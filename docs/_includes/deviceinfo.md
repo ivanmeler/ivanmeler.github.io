@@ -3,6 +3,15 @@
 
 # {{ page.title }} ({{ page.codename }})
 
+{% if device.lineage_240 %}
+{% assign ota_url = site.lineage_ota_base_url-24_0 | append: page.codename | append: ".json" %}
+{% fetch builds_raw ota_url %}
+{% json builds builds_raw %}
+{% assign build = builds[0].files[0] %}
+<a href="{{ build.url }}">Download {{ build.filename }}</a><br>
+[Changelog for LineageOS-24.0]({{ "/changes/" | append: page.codename | append: "-24.html" | relative_url }})
+{% endif %}
+
 {% assign ota_url = site.lineage_ota_base_url-21_0 | append: page.codename | append: ".json" %}
 {% fetch builds_raw ota_url %}
 {% json builds builds_raw %}
