@@ -18,6 +18,7 @@ rear_camera:
   - 12 MP, f/1.7, 26mm (wide), 1/2.55", 1.4µm, dual pixel PDAF, OIS
 front_camera: 5 MP, f/1.7, 22mm (wide), 1/4.1", 1.34µm
 sensors: Fingerprint, Accelerometer, Gyro, Proximity, Compass, Barometer, Heart Rate, SpO2
+xda_240: https://xdaforums.com/t/lineageos-24-0-and-kernel-4-4-302-for-samsung-galaxy-s7-edge-exynos-now-with-volte.4809024/
 xda_210: https://xdaforums.com/t/lineageos-21-0-android-14-signature-spoofing-ota-updates-for-s7-edge-exynos.4655852/
 xda_200: https://forum.xda-developers.com/t/lineageos-20-0-android-13-signature-spoofing-ota-updates-for-s7-edge-exynos.4484511/
 xda_191: https://forum.xda-developers.com/t/lineageos-19-1-android-12l-signature-spoofing-ota-updates-for-s7-edge-exynos.4369001/

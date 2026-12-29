@@ -9,6 +9,7 @@
 {% json builds builds_raw %}
 {% assign build = builds[0].files[0] %}
 <a href="{{ build.url }}">Download {{ build.filename }}</a><br>
+<a href="{{ device.xda_240 }}">XDA forum thread for LineageOS-24.0</a><br>
 [Changelog for LineageOS-24.0]({{ "/changes/" | append: page.codename | append: "-24.html" | relative_url }})
 {% endif %}
 
